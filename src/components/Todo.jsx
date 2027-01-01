@@ -10,7 +10,7 @@ const Component = () => {
             alert("Input Charater should be greater than 5");
             return;
         }
-        setTodo(prev => [...prev, curr]);
+        setTodo(prev => [...prev, curr.trim()]);
         setCurr("");
     }
     return (

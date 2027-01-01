@@ -18,7 +18,7 @@ const Component = () => {
             <h2>My Todo</h2>
             <label htmlFor="task">New Todo </label>
             <input type='text' name="task" id="task" value={curr} onChange={(e) => setCurr(e.target.value)} />
-            <button type='button' onClick={handleClick}>Add Todo</button>
+            <button type='button' onClick={handleClick}>New todo</button>
             <ul>
                 {
                     todo.map((ele, index) => (

@@ -1,4 +1,4 @@
-import React from 'react'
+import React, { useEffect } from 'react'
 import { useState } from 'react';
 
 const Component = () => {
@@ -13,6 +13,10 @@ const Component = () => {
         setTodo(prev => [...prev, curr.trim()]);
         setCurr("");
     }
+
+    useEffect(()=>{
+        console.log("todo added")
+    },[todo])
     return (
         <div>
             <h2>My Todo</h2>

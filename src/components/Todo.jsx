@@ -1,7 +1,7 @@
 import React from 'react'
 import { useState } from 'react';
 
-const Todo = () => {
+const Component = () => {
     const [todo, setTodo] = useState([]);
     const [curr, setCurr] = useState("");
     function handleClick() {
@@ -32,5 +32,7 @@ const Todo = () => {
         </div>
     )
 }
+
+const Todo=React.memo(Component)
 
 export default Todo
